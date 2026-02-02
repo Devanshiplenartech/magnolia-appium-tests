@@ -1,0 +1,140 @@
+
+�════════════════════════════════════════════════════════════════════════════════
+🚀 TEST SETUP STARTING
+�════════════════════════════════════════════════════════════════════════════════
+
+�════════════════════════════════════════════════════════════════════════════════
+📋 TEST CONFIGURATION
+�════════════════════════════════════════════════════════════════════════════════
+🎯 Platform: ANDROID
+🎯 Run Target: EMULATOR
+�────────────────────────────────────────────────────────────────────────────────
+🤖 ANDROID CONFIGURATION:
+&   Device Name: Medium Phone API 36.0
+   UDID: emulator-5554
+   Platform Version: 16
+7   App Package: com.magnoliacollectivewellness.app.dev
+A   App Activity: com.magnoliacollectivewellness.app.MainActivity
+<   App Path: /Users/plenar-ai-macmini/Downloads/app-dev.apk
+�────────────────────────────────────────────────────────────────────────────────
+🔧 COMMON SETTINGS:
+*   Appium Server URL: http://0.0.0.0:4723
+    Command Timeout: 120 seconds
+   No Reset: false
+�════════════════════════════════════════════════════════════════════════════════
+
+
+"🤖 === ANDROID DRIVER SETUP ===
+✅ Android Driver Ready
+
+�════════════════════════════════════════════════════════════════════════════════
+🚀 TEST SETUP STARTING
+�════════════════════════════════════════════════════════════════════════════════
+
+�════════════════════════════════════════════════════════════════════════════════
+📋 TEST CONFIGURATION
+�════════════════════════════════════════════════════════════════════════════════
+🎯 Platform: ANDROID
+🎯 Run Target: EMULATOR
+�────────────────────────────────────────────────────────────────────────────────
+🤖 ANDROID CONFIGURATION:
+&   Device Name: Medium Phone API 36.0
+   UDID: emulator-5554
+   Platform Version: 16
+7   App Package: com.magnoliacollectivewellness.app.dev
+A   App Activity: com.magnoliacollectivewellness.app.MainActivity
+<   App Path: /Users/plenar-ai-macmini/Downloads/app-dev.apk
+�────────────────────────────────────────────────────────────────────────────────
+🔧 COMMON SETTINGS:
+*   Appium Server URL: http://0.0.0.0:4723
+    Command Timeout: 120 seconds
+   No Reset: false
+�════════════════════════════════════════════════════════════════════════════════
+
+
+"🤖 === ANDROID DRIVER SETUP ===
+✅ Android Driver Ready
+
+�════════════════════════════════════════════════════════════════════════════════
+🚀 TEST SETUP STARTING
+�════════════════════════════════════════════════════════════════════════════════
+
+�════════════════════════════════════════════════════════════════════════════════
+📋 TEST CONFIGURATION
+�════════════════════════════════════════════════════════════════════════════════
+🎯 Platform: ANDROID
+🎯 Run Target: EMULATOR
+�────────────────────────────────────────────────────────────────────────────────
+🤖 ANDROID CONFIGURATION:
+&   Device Name: Medium Phone API 36.0
+   UDID: emulator-5554
+   Platform Version: 16
+7   App Package: com.magnoliacollectivewellness.app.dev
+A   App Activity: com.magnoliacollectivewellness.app.MainActivity
+<   App Path: /Users/plenar-ai-macmini/Downloads/app-dev.apk
+�────────────────────────────────────────────────────────────────────────────────
+🔧 COMMON SETTINGS:
+*   Appium Server URL: http://0.0.0.0:4723
+    Command Timeout: 120 seconds
+   No Reset: false
+�════════════════════════════════════════════════════════════════════════════════
+
+
+"🤖 === ANDROID DRIVER SETUP ===
+✅ Android Driver Ready
+
+�════════════════════════════════════════════════════════════════════════════════
+🚀 TEST SETUP STARTING
+�════════════════════════════════════════════════════════════════════════════════
+
+�════════════════════════════════════════════════════════════════════════════════
+📋 TEST CONFIGURATION
+�════════════════════════════════════════════════════════════════════════════════
+🎯 Platform: ANDROID
+🎯 Run Target: EMULATOR
+�────────────────────────────────────────────────────────────────────────────────
+🤖 ANDROID CONFIGURATION:
+&   Device Name: Medium Phone API 36.0
+   UDID: emulator-5554
+   Platform Version: 16
+7   App Package: com.magnoliacollectivewellness.app.dev
+A   App Activity: com.magnoliacollectivewellness.app.MainActivity
+<   App Path: /Users/plenar-ai-macmini/Downloads/app-dev.apk
+�────────────────────────────────────────────────────────────────────────────────
+🔧 COMMON SETTINGS:
+*   Appium Server URL: http://0.0.0.0:4723
+    Command Timeout: 120 seconds
+   No Reset: false
+�════════════════════════════════════════════════════════════════════════════════
+
+
+"🤖 === ANDROID DRIVER SETUP ===
+✅ Android Driver Ready
+
+�════════════════════════════════════════════════════════════════════════════════
+🚀 TEST SETUP STARTING
+�════════════════════════════════════════════════════════════════════════════════
+
+�════════════════════════════════════════════════════════════════════════════════
+📋 TEST CONFIGURATION
+�════════════════════════════════════════════════════════════════════════════════
+🎯 Platform: ANDROID
+🎯 Run Target: EMULATOR
+�────────────────────────────────────────────────────────────────────────────────
+🤖 ANDROID CONFIGURATION:
+&   Device Name: Medium Phone API 36.0
+   UDID: emulator-5554
+   Platform Version: 16
+7   App Package: com.magnoliacollectivewellness.app.dev
+A   App Activity: com.magnoliacollectivewellness.app.MainActivity
+<   App Path: /Users/plenar-ai-macmini/Downloads/app-dev.apk
+�────────────────────────────────────────────────────────────────────────────────
+🔧 COMMON SETTINGS:
+*   Appium Server URL: http://0.0.0.0:4723
+    Command Timeout: 120 seconds
+   No Reset: false
+�════════════════════════════════════════════════════════════════════════════════
+
+
+"🤖 === ANDROID DRIVER SETUP ===
+✅ Android Driver Ready
